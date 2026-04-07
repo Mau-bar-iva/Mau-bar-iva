@@ -1,4 +1,3 @@
-mejorame la sección de about me
 ## Hi there 👋
 
 # <picture> <img src = "https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExN3A1NmpwYmZwejE4MWJtdzJmdjBkMmRyd3ozMjF6bDBxbmNtMzE2eSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/5GPjq4a2MHTiYe9xE4/giphy.gif" width = 50px>  </picture> About Me:
